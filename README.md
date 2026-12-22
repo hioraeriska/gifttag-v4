@@ -1,0 +1,8 @@
+# Weekends Are Mine
+
+One fictional Christmas gift tag, written to `entry.txt` by `main.py`.
+The fish who kept the ring for 52 years signs the tag himself.
+
+![make.fun](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103.svg)
+![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/hioraeriska/gifttag-v4/rank.svg)
+![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/hioraeriska/gifttag-v4/reward.svg)
